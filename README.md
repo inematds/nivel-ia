@@ -6,6 +6,8 @@
 
 ## O que é
 
+> 🪜 **A escada completa, do AL1 ao AL7, com exemplos e quando subir de nível:** [Níveis de autonomia da IA](https://www.inema.club/ia/niveis-de-autonomia-da-ia/), no INEMA.CLUB. É a definição atual da escada; se algum nível estiver descrito de outro jeito aqui, vale a de lá.
+
 Sem medir, você não sabe o que ainda faz na mão, o que a IA já faz sozinha e quais portas abriu para ela. Este kit dá uma régua de cinco degraus, do AL1 (você faz sozinho) ao AL5 (a IA roda sozinha), e duas formas de medir: uma ficha de papel, que serve para qualquer pessoa e qualquer IA, e um programa que lê os registros do Claude Code e do Codex no seu computador e anota cada conexão usada. No fim, você sabe em que degrau está cada tarefa, qual pode subir agora e quando descer. Para começar, basta imprimir a ficha.
 
 ## 📖 Guia de uso
